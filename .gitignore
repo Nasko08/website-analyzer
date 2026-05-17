@@ -1,0 +1,21 @@
+# Environment
+.env
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# Logs
+server.log
+server.err
+
+# OS
+.DS_Store
+Thumbs.db
